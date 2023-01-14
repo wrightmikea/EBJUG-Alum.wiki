@@ -2,4 +2,4 @@
 
 A place to index ChatGPT prompts and responses and meta discussions
 
-* [Don Quixote Q&A](https://github.com/wrightmikea/EBJUG-Alum/blob/main/chatgpt-don-quixote.txt) ![Picasso's Don Quixote](https://en.wikipedia.org/wiki/Don_Quixote_%28Picasso%29#/media/File:Don_Quixote_(1955)_by_Pablo_Picasso.jpg)
+* [Don Quixote Q&A](https://github.com/wrightmikea/EBJUG-Alum/blob/main/chatgpt-don-quixote.txt) ![Picasso's Don Quixote](https://i.pinimg.com/564x/a5/9d/51/a59d51f8a37d47cdb4f41482178a42c2.jpg)

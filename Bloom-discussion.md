@@ -1,3 +1,5 @@
+<<< [Home](../wiki) >>>
+
 In addition to Stable Diffusion and ChatGPT, I've been trying out huggingface's Bloom AI model.
 
 [Demo](https://huggingface.co/spaces/huggingface/bloom_demo) (probably requires account creation and sign-in)

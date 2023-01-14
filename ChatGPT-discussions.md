@@ -2,4 +2,4 @@
 
 A place to index ChatGPT prompts and responses and meta discussions
 
-* Picasso's Don Quixote
+* [Don Quixote Q&A](https://github.com/wrightmikea/EBJUG-Alum/blob/main/chatgpt-don-quixote.txt)

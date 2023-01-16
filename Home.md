@@ -17,6 +17,7 @@ See [Discussions](../discussions/)  and feel free to add information to the foll
 other resources:
 
 * [(Video) Emad Mostaque is democratizing artificial intelligence](https://www.youtube.com/watch?v=YaRdZ7d6o2Y)
+* [EBJUG huffing face organization](https://huggingface.co/EBJUG) a place to share trained models
 
 
 

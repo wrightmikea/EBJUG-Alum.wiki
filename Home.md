@@ -4,6 +4,7 @@ Created 20230114 for discussion of ChatGPT, OpenAI APIs, and related technologie
 
 * [Bloom Discussion](../wiki/Bloom-discussion)
 * [ChatGPT Discussion](../wiki/ChatGPT-discussions)
+* [EleutherAI Discussion](../wiki/EleutherAI-discussion
 * [Stable Diffusion Discussion](../wiki/Stable-Diffusion-Discussion)
 
 other resources:

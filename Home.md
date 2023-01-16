@@ -4,7 +4,7 @@ Created 20230114 for discussion of ChatGPT, OpenAI APIs, and related technologie
 
 Bloom and EleutherAI are open source projects with git repos and downloadable models.  Bloom's model is ~750GB while EleutherAI's is ~2GB.
 CHatGPT is online and free to try with account creation; OpenAI APIs can be used with an initial credit and then require payment.
-Stable Diffusion focuses on text-to-image, is licensed, has a git repo and downloadable models ~4GB with account creation.  There are several Stable Diffusion (and similar) online text-to-image sites, that have some amount of free access and paid models.
+Stable Diffusion focuses on text-to-image, is licensed, has a git repo and downloadable models, ~4GB, with account creation and license agreement.  There are several Stable Diffusion (and similar) online text-to-image sites, that have some amount of free access and paid models.
 
 * [Bloom Discussion](../wiki/Bloom-discussion)
 * [ChatGPT Discussion](../wiki/ChatGPT-discussions)

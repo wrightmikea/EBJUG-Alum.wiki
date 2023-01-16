@@ -9,6 +9,7 @@ Stable Diffusion focuses on text-to-image, is licensed, has a git repo and downl
 * [Bloom Discussion](../wiki/Bloom-discussion)
 * [ChatGPT Discussion](../wiki/ChatGPT-discussions)
 * [EleutherAI Discussion](../wiki/EleutherAI-discussion)
+* [OpenAI API Discussion](../wiki/OpenAI-API-discussion)
 * [Stable Diffusion Discussion](../wiki/Stable-Diffusion-Discussion)
 
 other resources:

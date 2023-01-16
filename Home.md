@@ -8,7 +8,7 @@ Created 20230114 for discussion of ChatGPT, OpenAI APIs, and related technologie
 
 other resources:
 
-* [Emad Mostaque is democratizing [#artificialintelligence -- video](https://www.youtube.com/hashtag/artificialintelligence)](https://www.youtube.com/watch?v=YaRdZ7d6o2Y)
+* [(Video) Emad Mostaque is democratizing artificial intelligence](https://www.youtube.com/watch?v=YaRdZ7d6o2Y)
 
 
 

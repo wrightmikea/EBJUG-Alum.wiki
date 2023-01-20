@@ -6,3 +6,6 @@ A place to index ChatGPT prompts and responses and meta discussions
 
 * [Category Theory Terms A](https://github.com/wrightmikea/EBJUG-Alum/blob/main/chatgpt-category-theory.txt) 
 -- ChatGPT was confidently incorrect about multiplication and associativity and apologized when corrected.
+
+* [Kai the Hatchet Wielding Hitchiker](https://github.com/wrightmikea/EBJUG-Alum/blob/main/chatgpt-kai-hatchet-hitchhiker.txt)
+-- More confidently incorrect answers about the subject of a recent Netflix documentary.  When I asked for info about Kai, I received clearly made-up answers.  When I suggested each correction, ChatGPT apologized and gave a better answer.  It was wrong about the places, circumstances, participants, weapon, and news coverage follow-up questions' answers.

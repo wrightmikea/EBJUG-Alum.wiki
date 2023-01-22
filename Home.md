@@ -8,11 +8,14 @@ Stable Diffusion focuses on text-to-image, is licensed, has a git repo and downl
 
 See [Discussions](../discussions/)  and feel free to add information to the following wiki pages (and link to repo files as needed)
 
-* [Bloom Discussion](../wiki/Bloom-discussion)
-* [ChatGPT Discussion](../wiki/ChatGPT-discussions)
-* [EleutherAI Discussion](../wiki/EleutherAI-discussion)
-* [OpenAI API Discussion](../wiki/OpenAI-API-discussion)
-* [Stable Diffusion Discussion](../wiki/Stable-Diffusion-Discussion)
+Wiki Pages:
+
+* [Bloom](../wiki/Bloom-discussion) large, open AI
+* [ChatGPT](../wiki/ChatGPT-discussions) large, popular AI free beta
+* [EleutherAI](../wiki/EleutherAI-discussion) small, open AI
+* [OpenAI API](../wiki/OpenAI-API-discussion) pay-for-use endpoints
+* [Stable Diffusiion](../wiki/Stable-Diffusion-Discussion) text-to-image AI
+* [Tesseract](../wiki/Tesseract) open-source neural-net-based OCR library and command line tool
 
 other resources:
 

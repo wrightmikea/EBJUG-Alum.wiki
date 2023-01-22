@@ -10,11 +10,11 @@ See [Discussions](../discussions/)  and feel free to add information to the foll
 
 Wiki Pages:
 
-* [Bloom](../wiki/Bloom-discussion) large, open AI
-* [ChatGPT](../wiki/ChatGPT-discussions) large, popular AI free beta
-* [EleutherAI](../wiki/EleutherAI-discussion) small, open AI
-* [OpenAI API](../wiki/OpenAI-API-discussion) pay-for-use endpoints
-* [Stable Diffusiion](../wiki/Stable-Diffusion-Discussion) text-to-image AI
+* [Bloom](../wiki/Bloom) large, open AI
+* [ChatGPT](../wiki/ChatGPT) large, popular AI free beta
+* [EleutherAI](../wiki/EleutherAI) small, open AI
+* [OpenAI API](../wiki/OpenAI-API) pay-for-use endpoints
+* [Stable Diffusiion](../wiki/Stable-Diffusion) text-to-image AI
 * [Tesseract](../wiki/Tesseract) open-source neural-net-based OCR library and command line tool
 
 other resources:

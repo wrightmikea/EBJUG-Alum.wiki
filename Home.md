@@ -10,6 +10,7 @@ See [Discussions](../discussions/)  and feel free to add information to the foll
 
 Wiki Pages:
 
+* [AlphaFold](../wiki/AlphaFold) amino-acid sequences to folded protein
 * [Bloom](../wiki/Bloom) large, open AI
 * [ChatGPT](../wiki/ChatGPT) large, popular AI free beta
 * [EleutherAI](../wiki/EleutherAI) small, open AI
